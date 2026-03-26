@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Page</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Product Catalog</h1>
+        <nav>
+            <ul>
+                <li><a href="#" onclick="filterProducts('all')">All Products</a></li>
+                <li><a href="#" onclick="filterProducts('clothing')">Clothing</a></li>
+                <li><a href="#" onclick="filterProducts('accessories')">Accessories</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="product-grid">
+            <div class="product-item">
+                <img src="product1.jpg" alt="Product 1">
+                <h2>Product Title 1</h2>
+                <p>Product description goes here.</p>
+                <p>Price: $19.99</p>
+                <button onclick="addToCart(1)">Add to Cart</button>
+            </div>
+            <div class="product-item">
+                <img src="product2.jpg" alt="Product 2">
+                <h2>Product Title 2</h2>
+                <p>Product description goes here.</p>
+                <p>Price: $29.99</p>
+                <button onclick="addToCart(2)">Add to Cart</button>
+            </div>
+            <!-- Repeat for additional products -->
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Shop Name. All rights reserved.</p>
+    </footer>
+    <script>
+        function filterProducts(category) {
+            // Filtering logic goes here
+        }
+        function addToCart(productId) {
+            // Add to cart logic goes here
+            alert('Product ' + productId + ' added to cart!');
+        }
+    </script>
+</body>
+</html>
